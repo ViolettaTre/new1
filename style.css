@@ -1,0 +1,27 @@
+body {
+	font-family: Times New Roman;
+}
+h1 {
+	font-size: 32pt;
+	text-align: center;
+}
+p {
+	font-size: 14pt;
+	text-align: justify;
+}
+footer {
+	text-align: center;
+}
+nav {
+	float: right;
+	width: 10рх;
+	margin: lOpx ЗОрх lOpx Орх;
+	padding: lOpx;
+	border: black medium doube;
+	border-radius: lOpx; 
+}
+nav div {
+	font-size: 20pt;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
